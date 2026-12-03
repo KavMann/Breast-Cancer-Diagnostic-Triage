@@ -1,0 +1,118 @@
+{
+  "started_utc": "2026-11-21T11:13:18.735544+00:00",
+  "seed": 42,
+  "hardware": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "logical_cpus": 9,
+    "threads_requested": 4,
+    "gpu": "No accessible NVIDIA device reported",
+    "xgboost_device_requested": "cpu"
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "xgboost": "3.4.1"
+  },
+  "source_sha256": {
+    "breast_processed.csv": "91667e9a5739eb46869e2beed61345817c8e5940f54698cc7673437a41a2462d",
+    "busbra_processed.csv": "63d8b7cedaada424cf9574363a48d6802980974a3cab044b3e18da00e21b8d34",
+    "splits_manifest.json": "486e719c3dc634a0ffb7815dbb351b7189bdc6fc5ee6b98593f52f14c369bd12",
+    "uci_mmd_processed.csv": "f7a603aa3e5bb1937792e9a17411dd5b497002c37f05ceec3c3c414634e195f0"
+  },
+  "cohorts": {
+    "BrEaST": {
+      "dev_n": 192,
+      "holdout_n": 48,
+      "features": [
+        "rad_area",
+        "rad_perimeter",
+        "rad_circularity",
+        "rad_solidity",
+        "rad_eccentricity",
+        "rad_extent",
+        "rad_aspect_ratio",
+        "rad_in_mean",
+        "rad_in_std",
+        "rad_in_skew",
+        "rad_in_entropy",
+        "rad_ring_mean",
+        "rad_ring_std",
+        "rad_ring_skew",
+        "rad_ring_entropy",
+        "rad_contrast_ratio",
+        "shape_binary",
+        "margin_binary",
+        "age"
+      ],
+      "margin_values_corrected": 131,
+      "dev_malignant": 78,
+      "holdout_malignant": 20,
+      "dev_patients": null,
+      "holdout_patients": null,
+      "selected_model": "LogReg",
+      "tau_low": 0.17889779559118238,
+      "tau_high": 0.7,
+      "gate_FN_weight": 5
+    },
+    "BUS-BRA": {
+      "dev_n": 1500,
+      "holdout_n": 375,
+      "features": [
+        "rad_area",
+        "rad_perimeter",
+        "rad_circularity",
+        "rad_solidity",
+        "rad_eccentricity",
+        "rad_extent",
+        "rad_aspect_ratio",
+        "rad_in_mean",
+        "rad_in_std",
+        "rad_in_skew",
+        "rad_in_entropy",
+        "rad_ring_mean",
+        "rad_ring_std",
+        "rad_ring_skew",
+        "rad_ring_entropy",
+        "rad_contrast_ratio"
+      ],
+      "margin_values_corrected": 0,
+      "dev_malignant": 485,
+      "holdout_malignant": 122,
+      "dev_patients": 851,
+      "holdout_patients": 213,
+      "selected_model": "LogReg",
+      "tau_low": 0.12390781563126253,
+      "tau_high": 0.7,
+      "gate_FN_weight": 5
+    },
+    "UCI Mass": {
+      "dev_n": 768,
+      "holdout_n": 193,
+      "features": [
+        "Age",
+        "Shape",
+        "Margin",
+        "Density",
+        "shape_binary",
+        "margin_binary"
+      ],
+      "margin_values_corrected": 0,
+      "dev_malignant": 356,
+      "holdout_malignant": 89,
+      "dev_patients": null,
+      "holdout_patients": null,
+      "selected_model": "LogReg",
+      "tau_low": 0.13863727454909822,
+      "tau_high": 0.7,
+      "gate_FN_weight": 5
+    }
+  },
+  "protocol": "Fresh fits on cached features; fixed historical holdouts; not exact reproduction of prior report",
+  "script_sha256": "9f8baeb0fc8f16cf6416afd3c1a3a03920df6d18664da864b386fa5ef78fdd39",
+  "elapsed_seconds": 39.12403072699999,
+  "completed_utc": "2026-11-21T11:13:57.859575+00:00",
+  "status": "complete"
+}

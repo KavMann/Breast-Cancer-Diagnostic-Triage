@@ -1,70 +1,95 @@
-# Breast Cancer Diagnostic Triage — Model Code
+# Breast Cancer Diagnostic Triage
 
-Academic machine-learning research prototype. **Not for clinical use or medical decision-making.**
+This package accompanies a standalone study of breast lesion classification and specialist referral using BrEaST, BUS-BRA and UCI Mammographic Mass feature tables. All performance figures are calculated from executed models and saved predictions.
 
-This repository contains model-related Python code, configurations, and serialized artifacts. Datasets, reports and generated plots are **not redistributed**; the original public sources and formal citations are documented below.
+Read the [standalone PDF report](outputs/Breast_Cancer_Triage_Report.pdf) or [editable Word report](outputs/Breast_Cancer_Triage_Report.docx). Individual PNG and vector PDF figures are in [outputs/figures](outputs/figures/).
 
-## Model code and files
+## Recorded results
 
-| Path | Purpose |
-| --- | --- |
-| `src/01_audit_and_split.py` | Cohort audit and split generation |
-| `src/02_radiomics_and_features.py` | Ultrasound mask feature extraction |
-| `src/03_train_calibrate.py` | Training and probability calibration |
-| `src/04_triage_deferral.py` | Selective prediction / deferral |
-| `src/05_interpret_eval.py` | Interpretability and evaluation |
-| `export_models.py`, `predict.py` | Model exports and illustrative inference |
-| `models/*.joblib`, `models/model_manifest.json` | Serialized model pipelines and metadata |
-| `configs/config.yaml`, `requirements.txt` | Reproducibility configuration |
-| `run_all.sh`, `run_all.ps1` | Pipeline entry points |
+The completed run on 21 November 2026 took **39.1 seconds**, including model fitting, bootstrap intervals, permutation importance and figure export. Logistic regression was selected separately in each cohort.
 
-## Datasets, download locations, and citations
+| Cohort | Holdout records / images | ROC AUC | Average precision | False negatives / false positives at 0.5 |
+| --- | ---: | ---: | ---: | ---: |
+| BrEaST | 48 | 0.948 | 0.921 | 1 / 3 |
+| BUS-BRA | 375 | 0.922 | 0.840 | 32 / 22 |
+| UCI Mass | 193 | 0.881 | 0.857 | 9 / 28 |
 
-The model code uses **three distinct public benchmark datasets**, not the older Wisconsin Diagnostic Breast Cancer dataset. Obtain the data from the original hosts and follow each dataset's license/usage policy.
+![Holdout ROC and precision-recall curves](outputs/figures/01_discrimination.png)
 
-### 1. BrEaST / Breast-Lesions-USG (breast ultrasound)
+![Executed model and referral workflow](outputs/figures/08_model_workflow.png)
 
-- **Original source:** [The Cancer Imaging Archive — Breast-Lesions-USG](https://www.cancerimagingarchive.net/collection/breast-lesions-usg/)
-- **Dataset DOI:** [10.7937/9WKK-Q141](https://doi.org/10.7937/9WKK-Q141)
-- **Associated paper:** Pawłowska, A., et al. (2024). *Curated benchmark dataset for ultrasound based breast lesion analysis.* *Scientific Data*. [https://doi.org/10.1038/s41597-024-02984-z](https://doi.org/10.1038/s41597-024-02984-z)
-- **Repository's expected inputs:** Clinical spreadsheet in `data/raw/` with `breast` in its filename and ultrasound images/masks extracted to their expected folders. The original project source also identifies a [clinical spreadsheet](https://www.cancerimagingarchive.net/wp-content/uploads/BrEaST-Lesions-USG-clinical-data-Dec-15-2023.xlsx) and [images and masks archive](https://www.cancerimagingarchive.net/wp-content/uploads/BrEaST-Lesions_USG-images_and_masks-Dec-15-2023.zip); use the collection page as the authoritative access point if direct URLs change.
-- **Project subset:** The source code filters normal cases and 12 listed post-biopsy / post-surgical artifact case IDs, expecting 240 retained cases (142 benign, 98 malignant). This is the **project's filtered cohort**, not necessarily the full dataset size.
+At approximately 20% referral, asymmetric priority has lower retained weighted error on BrEaST, the learned gate has lower error on BUS-BRA, and they tie on UCI Mass. The report explains the evaluation and limitations.
 
-**Citation:** Pawłowska et al. *A curated benchmark dataset for ultrasound based breast lesion analysis (Breast-Lesions-USG), Version 1.* The Cancer Imaging Archive (2024). https://doi.org/10.7937/9WKK-Q141
+## What was executed
 
-### 2. BUS-BRA (breast ultrasound)
+- Five model families: logistic regression, RBF SVM, random forest, histogram gradient boosting and XGBoost.
+- Five development folds for model selection by average precision; three inner folds for sigmoid calibration. Imputation and standardisation are inside every calibration estimator.
+- Patient-disjoint splitting for BUS-BRA at the holdout, selection and calibration levels.
+- Fresh model fits and probabilities on the saved historical holdouts. These holdouts were previously examined, so this is not untouched external validation.
+- Exact-match repair of the BrEaST margin indicator. The input CSV is unchanged; the correction is applied in memory, with its count recorded in metadata.
+- Three referral rankings: symmetric uncertainty, an asymmetric grey-zone rule, and a logistic gate trained using development out-of-fold errors. The random baseline is an exact mathematical expectation based on the new error counts, not a simulated observation.
+- At each capacity, round(n * capacity) highest-ranked items are referred. Ties use stable input order. Residual errors are measured only in retained items; clinicians are not assumed perfect.
+- Bootstrap AUC intervals use 1,000 replicates and patient resampling for BUS-BRA. Permutation importance uses 20 image/record-level repeats; error bars are permutation SD, not confidence intervals.
 
-- **Original source:** [BUS-BRA dataset, Zenodo record 8231412](https://zenodo.org/records/8231412)
-- **Dataset DOI:** [10.5281/zenodo.8231412](https://doi.org/10.5281/zenodo.8231412)
-- **Related reference implementation:** [wgomezf/BUS-BRA](https://github.com/wgomezf/BUS-BRA)
-- **Repository's expected inputs:** Extract the Zenodo dataset and place the relevant metadata table at `data/raw/bus_data.csv`, or retain its CSV within `data/raw/busbra/` as handled by the ingestion script. Image/mask paths must be adjusted to the actual extracted layout.
-- **Project cohort:** 1,875 ultrasound images from 1,064 patients, grouped by the `Case` patient identifier. Counts reflect the project audit expectations.
+## Actual execution hardware
 
-**Required research paper citation:** Gómez-Flores, W., Gregorio-Calas, M. J., & Coelho de Albuquerque Pereira, W. (2024). BUS-BRA: A breast ultrasound dataset for assessing computer-aided diagnosis systems. *Medical Physics, 51*(4), 3110–3123. https://doi.org/10.1002/mp.16812
+The recorded run used hosted Linux CPU computation. The runtime exposed an AMD EPYC 9V74 CPU; four threads were requested. No accessible NVIDIA GPU was reported. See `outputs/run_metadata.json` and `outputs/run.log` for the actual runtime, package versions, input hashes, selected models and timestamps.
 
-**Dataset citation:** BUS-BRA: A Breast Ultrasound Dataset for Assessing Computer-aided Diagnosis Systems. Zenodo. https://doi.org/10.5281/zenodo.8231412
+## Run on a Windows PC
 
-The authors explicitly request citation of the *Medical Physics* paper for research based on BUS-BRA.
+Install Python 3.12 from https://www.python.org/downloads/ if it is not already installed. Clone the repository or download and extract its ZIP first. Double-click `run_windows.cmd` to create a project-local virtual environment, install the pinned dependencies and run CPU training. This uses the CPU on whichever computer launches it. The script replaces this extracted copy's `outputs/` files on rerun; retain an original copy if you need both runs.
 
-### 3. UCI Mammographic Mass (mammography tabular features)
+For an optional CUDA XGBoost run, open Command Prompt in this folder and run:
 
-- **Original source:** [UCI Machine Learning Repository — Mammographic Mass (#161)](https://archive.ics.uci.edu/dataset/161/mammographic+mass)
-- **Dataset DOI:** [10.24432/C53K6Z](https://doi.org/10.24432/C53K6Z)
-- **Expected input:** Download `mammographic_masses.data` and place it at `data/raw/mammographic_masses.data`.
-- **Original size:** 961 records. The ingestion script interprets `?` as missing, drops missing target `Severity`, and excludes `BI_RADS` as a predictor.
-- **License:** CC BY 4.0, subject to attribution and the source terms.
+```bat
+run_windows.cmd cuda
+```
 
-**Citation:** Elter, M. (2007). *Mammographic Mass* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C53K6Z
+Only XGBoost is configured to use CUDA. The other model families remain on CPU. The script checks the fitted XGBoost configuration and fails if CUDA was requested but CPU fallback occurred. This CUDA path was not tested on an RTX 5070 here; it requires a compatible installed NVIDIA driver and XGBoost build. GPU configuration follows https://xgboost.readthedocs.io/en/stable/gpu/ .
 
-## Reproducing the project
+A small tabular dataset need not train faster on a GPU. The CPU path is sufficient to recreate all figures.
 
-1. Install Python dependencies from `requirements.txt`.
-2. Download all three datasets from the cited sources and arrange `data/raw/` as the scripts expect. **Images, masks, and the UCI original data file were not all present in the archived project ZIP**, so a clean run requires sourcing and placing them appropriately.
-3. Inspect `src/01_audit_and_split.py` and `src/02_radiomics_and_features.py` for directory structure, dataset-specific column names, image filenames and mask mappings before running.
-4. Execute `bash run_all.sh` (Linux/macOS) or `./run_all.ps1` (PowerShell) after the inputs are configured. These commands have not been independently tested in a clean environment in this repository.
+## Run manually
 
-The trained `.joblib` models are Python pickle-based files: load only from trusted sources in a compatible Python / scikit-learn environment.
+```bash
+python -m venv .venv
+# Activate .venv using the command for your operating system.
+python -m pip install -r requirements.txt
+python run_models.py --device cpu --threads 4
+python verify_results.py
+python build_report.py
+```
 
-## Scope and limitations
+`build_report.py` updates the Word report from the newly generated tables. If model selection, referral ordering or leading features change, it stops and asks for a narrative review rather than writing stale conclusions. Export that DOCX to PDF using Word or LibreOffice after a new run; the included PDF describes the delivered hosted run.
 
-Model inference and evaluation scripts are educational research artifacts. The corrected evaluation was not independently revalidated against every saved model in this repository. Thresholds and suggested triage actions are **not** clinically validated. Do not use the software to screen, diagnose, clear patients or decide on biopsy.
+## Evidence
+
+- `data/`: original saved feature tables and historical split indices.
+- `outputs/predictions/`: all candidate development OOF probabilities and selected-model holdout probabilities, labels, referral scores and 20% referral indicators.
+- `outputs/tables/`: model selection scores, holdout metrics, full referral curves and permutation importance.
+- `outputs/models/`: newly fitted calibrated classifiers and referral gates.
+- `outputs/figures/`: eight new figures, each in PNG and PDF format.
+- `outputs/run_metadata.json`: input/source SHA-256, execution hardware and versions.
+- `outputs/verification.txt`: independent recomputation checks against saved predictions.
+
+The numeric results and plots describe the documented experiment. Development cross-validation supports model selection; it is not an unbiased nested evaluation of the final selected procedure. No cross-cohort transfer experiment was performed.
+
+The classifier and gate expect the ordered feature columns in metadata. Apply the same BrEaST margin correction at inference. Gate inputs append `p_hat` and `p_margin`; never load untrusted joblib files.
+
+## Dataset sources
+
+See [data attribution and licenses](data/README.md) for public-source provenance, anonymization information, CC BY 4.0 terms and descriptions of the derived tables.
+
+The feature tables were carried forward from the user's saved project package, `Breast_Cancer_Triage_GitHub_Ready.zip`. Raw ultrasound images and masks are not included; radiomic extraction was not rerun or independently audited.
+
+- BrEaST: Pawlowska et al., Scientific Data (2024), https://doi.org/10.1038/s41597-024-02984-z
+- BUS-BRA: Gomez-Flores et al., Medical Physics (2024), https://doi.org/10.1002/mp.16812
+- UCI Mammographic Mass: Elter (2007), https://doi.org/10.24432/C53K6Z
+
+This is an academic research prototype; the experiment measures model errors, not clinical outcomes.
+
+## Repository scope
+
+This version contains the executed feature-table experiment and its matching outputs. The superseded `src/` pipeline, `configs/`, root `models/`, `export_models.py`, `predict.py`, and `run_all` launchers were removed from the current tree to avoid mixing incompatible artifacts. They remain available in Git history. Raw-image preprocessing is outside this executable package; use the dataset sources above for original images and masks.
+
+The training script and all input tables retain the SHA-256 hashes recorded in the original run metadata. Documentation changes do not imply a new training run.

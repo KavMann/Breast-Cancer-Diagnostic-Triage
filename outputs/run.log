@@ -1,0 +1,36 @@
+{
+  "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "logical_cpus": 9,
+  "threads_requested": 4,
+  "gpu": "No accessible NVIDIA device reported",
+  "xgboost_device_requested": "cpu"
+}
+
+COHORT BrEaST
+  LogReg: selection CV AP=0.8681; 0.1s
+  SVC_RBF: selection CV AP=0.8241; 0.1s
+  RandomForest: selection CV AP=0.8224; 6.2s
+  HistGBDT: selection CV AP=0.8036; 0.7s
+  XGBoost: selection CV AP=0.7766; 0.7s
+  Selected: LogReg
+  HOLDOUT {"cohort": "BrEaST", "selected_model": "LogReg", "n": 48, "malignant": 20, "AUC": 0.9482142857142857, "AUC_CI_low": 0.8828010110294118, "AUC_CI_high": 0.9944444444444444, "AP": 0.9208191962835925, "Brier": 0.08504343578818689, "accuracy": 0.9166666666666666, "sensitivity": 0.95, "specificity": 0.8928571428571429, "TN": 25, "FP": 3, "FN": 1, "TP": 19}
+
+COHORT BUS-BRA
+  LogReg: selection CV AP=0.8754; 0.4s
+  SVC_RBF: selection CV AP=0.8571; 0.5s
+  RandomForest: selection CV AP=0.8640; 8.8s
+  HistGBDT: selection CV AP=0.8641; 2.6s
+  XGBoost: selection CV AP=0.8689; 1.6s
+  Selected: LogReg
+  HOLDOUT {"cohort": "BUS-BRA", "selected_model": "LogReg", "n": 375, "malignant": 122, "AUC": 0.9220177541631568, "AUC_CI_low": 0.8797873623053769, "AUC_CI_high": 0.9553856177023509, "AP": 0.8402879877960102, "Brier": 0.10440994665192986, "accuracy": 0.856, "sensitivity": 0.7377049180327869, "specificity": 0.9130434782608695, "TN": 231, "FP": 22, "FN": 32, "TP": 90}
+
+COHORT UCI Mass
+  LogReg: selection CV AP=0.8099; 0.1s
+  SVC_RBF: selection CV AP=0.7887; 0.2s
+  RandomForest: selection CV AP=0.7883; 6.4s
+  HistGBDT: selection CV AP=0.7838; 1.1s
+  XGBoost: selection CV AP=0.8029; 0.5s
+  Selected: LogReg
+  HOLDOUT {"cohort": "UCI Mass", "selected_model": "LogReg", "n": 193, "malignant": 89, "AUC": 0.8812121866897148, "AUC_CI_low": 0.829299935948729, "AUC_CI_high": 0.9210766891781137, "AP": 0.8567941742087946, "Brier": 0.14180489304196425, "accuracy": 0.8082901554404145, "sensitivity": 0.898876404494382, "specificity": 0.7307692307692307, "TN": 76, "FP": 28, "FN": 9, "TP": 80}
+COMPLETE: 39.1 seconds. Graphs: /workspace/scratch/cae4c5a92e92/results_package/outputs/figures

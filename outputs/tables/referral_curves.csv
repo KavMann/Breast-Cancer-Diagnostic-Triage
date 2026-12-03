@@ -1,0 +1,613 @@
+cohort,policy,capacity,referred,retained,FN,FP,weighted_error
+BrEaST,Random expectation,0.0,0,48,1.0,3.0,13.0
+BrEaST,Symmetric uncertainty,0.0,0,48,1.0,3.0,13.0
+BrEaST,Asymmetric priority,0.0,0,48,1.0,3.0,13.0
+BrEaST,Learned gate,0.0,0,48,1.0,3.0,13.0
+BrEaST,Random expectation,0.01,0,48,1.0,3.0,13.0
+BrEaST,Symmetric uncertainty,0.01,0,48,1.0,3.0,13.0
+BrEaST,Asymmetric priority,0.01,0,48,1.0,3.0,13.0
+BrEaST,Learned gate,0.01,0,48,1.0,3.0,13.0
+BrEaST,Random expectation,0.02,1,47,0.9791666666666666,2.9375,12.729166666666666
+BrEaST,Symmetric uncertainty,0.02,1,47,1.0,3.0,13.0
+BrEaST,Asymmetric priority,0.02,1,47,1.0,3.0,13.0
+BrEaST,Learned gate,0.02,1,47,1.0,3.0,13.0
+BrEaST,Random expectation,0.03,1,47,0.9791666666666666,2.9375,12.729166666666666
+BrEaST,Symmetric uncertainty,0.03,1,47,1.0,3.0,13.0
+BrEaST,Asymmetric priority,0.03,1,47,1.0,3.0,13.0
+BrEaST,Learned gate,0.03,1,47,1.0,3.0,13.0
+BrEaST,Random expectation,0.04,2,46,0.9583333333333334,2.875,12.458333333333334
+BrEaST,Symmetric uncertainty,0.04,2,46,1.0,3.0,13.0
+BrEaST,Asymmetric priority,0.04,2,46,1.0,3.0,13.0
+BrEaST,Learned gate,0.04,2,46,1.0,3.0,13.0
+BrEaST,Random expectation,0.05,2,46,0.9583333333333334,2.875,12.458333333333334
+BrEaST,Symmetric uncertainty,0.05,2,46,1.0,3.0,13.0
+BrEaST,Asymmetric priority,0.05,2,46,1.0,3.0,13.0
+BrEaST,Learned gate,0.05,2,46,1.0,3.0,13.0
+BrEaST,Random expectation,0.06,3,45,0.9375,2.8125,12.1875
+BrEaST,Symmetric uncertainty,0.06,3,45,1.0,3.0,13.0
+BrEaST,Asymmetric priority,0.06,3,45,1.0,3.0,13.0
+BrEaST,Learned gate,0.06,3,45,1.0,3.0,13.0
+BrEaST,Random expectation,0.07,3,45,0.9375,2.8125,12.1875
+BrEaST,Symmetric uncertainty,0.07,3,45,1.0,3.0,13.0
+BrEaST,Asymmetric priority,0.07,3,45,1.0,3.0,13.0
+BrEaST,Learned gate,0.07,3,45,1.0,3.0,13.0
+BrEaST,Random expectation,0.08,4,44,0.9166666666666666,2.75,11.916666666666666
+BrEaST,Symmetric uncertainty,0.08,4,44,1.0,3.0,13.0
+BrEaST,Asymmetric priority,0.08,4,44,1.0,3.0,13.0
+BrEaST,Learned gate,0.08,4,44,1.0,3.0,13.0
+BrEaST,Random expectation,0.09,4,44,0.9166666666666666,2.75,11.916666666666666
+BrEaST,Symmetric uncertainty,0.09,4,44,1.0,3.0,13.0
+BrEaST,Asymmetric priority,0.09,4,44,1.0,3.0,13.0
+BrEaST,Learned gate,0.09,4,44,1.0,3.0,13.0
+BrEaST,Random expectation,0.1,5,43,0.8958333333333334,2.6875,11.645833333333334
+BrEaST,Symmetric uncertainty,0.1,5,43,1.0,3.0,13.0
+BrEaST,Asymmetric priority,0.1,5,43,1.0,3.0,13.0
+BrEaST,Learned gate,0.1,5,43,1.0,3.0,13.0
+BrEaST,Random expectation,0.11,5,43,0.8958333333333334,2.6875,11.645833333333334
+BrEaST,Symmetric uncertainty,0.11,5,43,1.0,3.0,13.0
+BrEaST,Asymmetric priority,0.11,5,43,1.0,3.0,13.0
+BrEaST,Learned gate,0.11,5,43,1.0,3.0,13.0
+BrEaST,Random expectation,0.12,6,42,0.875,2.625,11.375
+BrEaST,Symmetric uncertainty,0.12,6,42,1.0,3.0,13.0
+BrEaST,Asymmetric priority,0.12,6,42,1.0,3.0,13.0
+BrEaST,Learned gate,0.12,6,42,1.0,3.0,13.0
+BrEaST,Random expectation,0.13,6,42,0.875,2.625,11.375
+BrEaST,Symmetric uncertainty,0.13,6,42,1.0,3.0,13.0
+BrEaST,Asymmetric priority,0.13,6,42,1.0,3.0,13.0
+BrEaST,Learned gate,0.13,6,42,1.0,3.0,13.0
+BrEaST,Random expectation,0.14,7,41,0.8541666666666666,2.5625,11.104166666666666
+BrEaST,Symmetric uncertainty,0.14,7,41,1.0,3.0,13.0
+BrEaST,Asymmetric priority,0.14,7,41,1.0,3.0,13.0
+BrEaST,Learned gate,0.14,7,41,1.0,2.0,12.0
+BrEaST,Random expectation,0.15,7,41,0.8541666666666666,2.5625,11.104166666666666
+BrEaST,Symmetric uncertainty,0.15,7,41,1.0,3.0,13.0
+BrEaST,Asymmetric priority,0.15,7,41,1.0,3.0,13.0
+BrEaST,Learned gate,0.15,7,41,1.0,2.0,12.0
+BrEaST,Random expectation,0.16,8,40,0.8333333333333334,2.5,10.833333333333334
+BrEaST,Symmetric uncertainty,0.16,8,40,1.0,2.0,12.0
+BrEaST,Asymmetric priority,0.16,8,40,1.0,3.0,13.0
+BrEaST,Learned gate,0.16,8,40,1.0,2.0,12.0
+BrEaST,Random expectation,0.17,8,40,0.8333333333333334,2.5,10.833333333333334
+BrEaST,Symmetric uncertainty,0.17,8,40,1.0,2.0,12.0
+BrEaST,Asymmetric priority,0.17,8,40,1.0,3.0,13.0
+BrEaST,Learned gate,0.17,8,40,1.0,2.0,12.0
+BrEaST,Random expectation,0.18,9,39,0.8125,2.4375,10.5625
+BrEaST,Symmetric uncertainty,0.18,9,39,1.0,1.0,11.0
+BrEaST,Asymmetric priority,0.18,9,39,1.0,3.0,13.0
+BrEaST,Learned gate,0.18,9,39,1.0,2.0,12.0
+BrEaST,Random expectation,0.19,9,39,0.8125,2.4375,10.5625
+BrEaST,Symmetric uncertainty,0.19,9,39,1.0,1.0,11.0
+BrEaST,Asymmetric priority,0.19,9,39,1.0,3.0,13.0
+BrEaST,Learned gate,0.19,9,39,1.0,2.0,12.0
+BrEaST,Random expectation,0.2,10,38,0.7916666666666666,2.375,10.291666666666666
+BrEaST,Symmetric uncertainty,0.2,10,38,1.0,1.0,11.0
+BrEaST,Asymmetric priority,0.2,10,38,0.0,3.0,3.0
+BrEaST,Learned gate,0.2,10,38,1.0,2.0,12.0
+BrEaST,Random expectation,0.21,10,38,0.7916666666666666,2.375,10.291666666666666
+BrEaST,Symmetric uncertainty,0.21,10,38,1.0,1.0,11.0
+BrEaST,Asymmetric priority,0.21,10,38,0.0,3.0,3.0
+BrEaST,Learned gate,0.21,10,38,1.0,2.0,12.0
+BrEaST,Random expectation,0.22,11,37,0.7708333333333334,2.3125,10.020833333333334
+BrEaST,Symmetric uncertainty,0.22,11,37,1.0,1.0,11.0
+BrEaST,Asymmetric priority,0.22,11,37,0.0,2.0,2.0
+BrEaST,Learned gate,0.22,11,37,1.0,1.0,11.0
+BrEaST,Random expectation,0.23,11,37,0.7708333333333334,2.3125,10.020833333333334
+BrEaST,Symmetric uncertainty,0.23,11,37,1.0,1.0,11.0
+BrEaST,Asymmetric priority,0.23,11,37,0.0,2.0,2.0
+BrEaST,Learned gate,0.23,11,37,1.0,1.0,11.0
+BrEaST,Random expectation,0.24,12,36,0.75,2.25,9.75
+BrEaST,Symmetric uncertainty,0.24,12,36,1.0,1.0,11.0
+BrEaST,Asymmetric priority,0.24,12,36,0.0,1.0,1.0
+BrEaST,Learned gate,0.24,12,36,1.0,1.0,11.0
+BrEaST,Random expectation,0.25,12,36,0.75,2.25,9.75
+BrEaST,Symmetric uncertainty,0.25,12,36,1.0,1.0,11.0
+BrEaST,Asymmetric priority,0.25,12,36,0.0,1.0,1.0
+BrEaST,Learned gate,0.25,12,36,1.0,1.0,11.0
+BrEaST,Random expectation,0.26,12,36,0.75,2.25,9.75
+BrEaST,Symmetric uncertainty,0.26,12,36,1.0,1.0,11.0
+BrEaST,Asymmetric priority,0.26,12,36,0.0,1.0,1.0
+BrEaST,Learned gate,0.26,12,36,1.0,1.0,11.0
+BrEaST,Random expectation,0.27,13,35,0.7291666666666666,2.1875,9.479166666666666
+BrEaST,Symmetric uncertainty,0.27,13,35,1.0,1.0,11.0
+BrEaST,Asymmetric priority,0.27,13,35,0.0,1.0,1.0
+BrEaST,Learned gate,0.27,13,35,1.0,1.0,11.0
+BrEaST,Random expectation,0.28,13,35,0.7291666666666666,2.1875,9.479166666666666
+BrEaST,Symmetric uncertainty,0.28,13,35,1.0,1.0,11.0
+BrEaST,Asymmetric priority,0.28,13,35,0.0,1.0,1.0
+BrEaST,Learned gate,0.28,13,35,1.0,1.0,11.0
+BrEaST,Random expectation,0.29,14,34,0.7083333333333334,2.125,9.208333333333334
+BrEaST,Symmetric uncertainty,0.29,14,34,0.0,1.0,1.0
+BrEaST,Asymmetric priority,0.29,14,34,0.0,1.0,1.0
+BrEaST,Learned gate,0.29,14,34,1.0,1.0,11.0
+BrEaST,Random expectation,0.3,14,34,0.7083333333333334,2.125,9.208333333333334
+BrEaST,Symmetric uncertainty,0.3,14,34,0.0,1.0,1.0
+BrEaST,Asymmetric priority,0.3,14,34,0.0,1.0,1.0
+BrEaST,Learned gate,0.3,14,34,1.0,1.0,11.0
+BrEaST,Random expectation,0.31,15,33,0.6875,2.0625,8.9375
+BrEaST,Symmetric uncertainty,0.31,15,33,0.0,1.0,1.0
+BrEaST,Asymmetric priority,0.31,15,33,0.0,1.0,1.0
+BrEaST,Learned gate,0.31,15,33,1.0,1.0,11.0
+BrEaST,Random expectation,0.32,15,33,0.6875,2.0625,8.9375
+BrEaST,Symmetric uncertainty,0.32,15,33,0.0,1.0,1.0
+BrEaST,Asymmetric priority,0.32,15,33,0.0,1.0,1.0
+BrEaST,Learned gate,0.32,15,33,1.0,1.0,11.0
+BrEaST,Random expectation,0.33,16,32,0.6666666666666666,2.0,8.666666666666666
+BrEaST,Symmetric uncertainty,0.33,16,32,0.0,1.0,1.0
+BrEaST,Asymmetric priority,0.33,16,32,0.0,1.0,1.0
+BrEaST,Learned gate,0.33,16,32,1.0,1.0,11.0
+BrEaST,Random expectation,0.34,16,32,0.6666666666666666,2.0,8.666666666666666
+BrEaST,Symmetric uncertainty,0.34,16,32,0.0,1.0,1.0
+BrEaST,Asymmetric priority,0.34,16,32,0.0,1.0,1.0
+BrEaST,Learned gate,0.34,16,32,1.0,1.0,11.0
+BrEaST,Random expectation,0.35,17,31,0.6458333333333334,1.9375,8.395833333333334
+BrEaST,Symmetric uncertainty,0.35,17,31,0.0,1.0,1.0
+BrEaST,Asymmetric priority,0.35,17,31,0.0,1.0,1.0
+BrEaST,Learned gate,0.35,17,31,0.0,1.0,1.0
+BrEaST,Random expectation,0.36,17,31,0.6458333333333334,1.9375,8.395833333333334
+BrEaST,Symmetric uncertainty,0.36,17,31,0.0,1.0,1.0
+BrEaST,Asymmetric priority,0.36,17,31,0.0,1.0,1.0
+BrEaST,Learned gate,0.36,17,31,0.0,1.0,1.0
+BrEaST,Random expectation,0.37,18,30,0.625,1.875,8.125
+BrEaST,Symmetric uncertainty,0.37,18,30,0.0,1.0,1.0
+BrEaST,Asymmetric priority,0.37,18,30,0.0,1.0,1.0
+BrEaST,Learned gate,0.37,18,30,0.0,1.0,1.0
+BrEaST,Random expectation,0.38,18,30,0.625,1.875,8.125
+BrEaST,Symmetric uncertainty,0.38,18,30,0.0,1.0,1.0
+BrEaST,Asymmetric priority,0.38,18,30,0.0,1.0,1.0
+BrEaST,Learned gate,0.38,18,30,0.0,1.0,1.0
+BrEaST,Random expectation,0.39,19,29,0.6041666666666666,1.8125,7.854166666666667
+BrEaST,Symmetric uncertainty,0.39,19,29,0.0,0.0,0.0
+BrEaST,Asymmetric priority,0.39,19,29,0.0,1.0,1.0
+BrEaST,Learned gate,0.39,19,29,0.0,1.0,1.0
+BrEaST,Random expectation,0.4,19,29,0.6041666666666666,1.8125,7.854166666666667
+BrEaST,Symmetric uncertainty,0.4,19,29,0.0,0.0,0.0
+BrEaST,Asymmetric priority,0.4,19,29,0.0,1.0,1.0
+BrEaST,Learned gate,0.4,19,29,0.0,1.0,1.0
+BrEaST,Random expectation,0.41,20,28,0.5833333333333334,1.75,7.583333333333333
+BrEaST,Symmetric uncertainty,0.41,20,28,0.0,0.0,0.0
+BrEaST,Asymmetric priority,0.41,20,28,0.0,1.0,1.0
+BrEaST,Learned gate,0.41,20,28,0.0,1.0,1.0
+BrEaST,Random expectation,0.42,20,28,0.5833333333333334,1.75,7.583333333333333
+BrEaST,Symmetric uncertainty,0.42,20,28,0.0,0.0,0.0
+BrEaST,Asymmetric priority,0.42,20,28,0.0,1.0,1.0
+BrEaST,Learned gate,0.42,20,28,0.0,1.0,1.0
+BrEaST,Random expectation,0.43,21,27,0.5625,1.6875,7.3125
+BrEaST,Symmetric uncertainty,0.43,21,27,0.0,0.0,0.0
+BrEaST,Asymmetric priority,0.43,21,27,0.0,1.0,1.0
+BrEaST,Learned gate,0.43,21,27,0.0,1.0,1.0
+BrEaST,Random expectation,0.44,21,27,0.5625,1.6875,7.3125
+BrEaST,Symmetric uncertainty,0.44,21,27,0.0,0.0,0.0
+BrEaST,Asymmetric priority,0.44,21,27,0.0,1.0,1.0
+BrEaST,Learned gate,0.44,21,27,0.0,1.0,1.0
+BrEaST,Random expectation,0.45,22,26,0.5416666666666666,1.625,7.041666666666667
+BrEaST,Symmetric uncertainty,0.45,22,26,0.0,0.0,0.0
+BrEaST,Asymmetric priority,0.45,22,26,0.0,0.0,0.0
+BrEaST,Learned gate,0.45,22,26,0.0,1.0,1.0
+BrEaST,Random expectation,0.46,22,26,0.5416666666666666,1.625,7.041666666666667
+BrEaST,Symmetric uncertainty,0.46,22,26,0.0,0.0,0.0
+BrEaST,Asymmetric priority,0.46,22,26,0.0,0.0,0.0
+BrEaST,Learned gate,0.46,22,26,0.0,1.0,1.0
+BrEaST,Random expectation,0.47,23,25,0.5208333333333334,1.5625,6.770833333333333
+BrEaST,Symmetric uncertainty,0.47,23,25,0.0,0.0,0.0
+BrEaST,Asymmetric priority,0.47,23,25,0.0,0.0,0.0
+BrEaST,Learned gate,0.47,23,25,0.0,1.0,1.0
+BrEaST,Random expectation,0.48,23,25,0.5208333333333334,1.5625,6.770833333333333
+BrEaST,Symmetric uncertainty,0.48,23,25,0.0,0.0,0.0
+BrEaST,Asymmetric priority,0.48,23,25,0.0,0.0,0.0
+BrEaST,Learned gate,0.48,23,25,0.0,1.0,1.0
+BrEaST,Random expectation,0.49,24,24,0.5,1.5,6.5
+BrEaST,Symmetric uncertainty,0.49,24,24,0.0,0.0,0.0
+BrEaST,Asymmetric priority,0.49,24,24,0.0,0.0,0.0
+BrEaST,Learned gate,0.49,24,24,0.0,1.0,1.0
+BrEaST,Random expectation,0.5,24,24,0.5,1.5,6.5
+BrEaST,Symmetric uncertainty,0.5,24,24,0.0,0.0,0.0
+BrEaST,Asymmetric priority,0.5,24,24,0.0,0.0,0.0
+BrEaST,Learned gate,0.5,24,24,0.0,1.0,1.0
+BUS-BRA,Random expectation,0.0,0,375,32.0,22.0,342.0
+BUS-BRA,Symmetric uncertainty,0.0,0,375,32.0,22.0,342.0
+BUS-BRA,Asymmetric priority,0.0,0,375,32.0,22.0,342.0
+BUS-BRA,Learned gate,0.0,0,375,32.0,22.0,342.0
+BUS-BRA,Random expectation,0.01,4,371,31.658666666666665,21.765333333333334,338.352
+BUS-BRA,Symmetric uncertainty,0.01,4,371,29.0,22.0,312.0
+BUS-BRA,Asymmetric priority,0.01,4,371,30.0,22.0,322.0
+BUS-BRA,Learned gate,0.01,4,371,31.0,22.0,332.0
+BUS-BRA,Random expectation,0.02,8,367,31.317333333333334,21.530666666666665,334.704
+BUS-BRA,Symmetric uncertainty,0.02,8,367,27.0,22.0,292.0
+BUS-BRA,Asymmetric priority,0.02,8,367,27.0,22.0,292.0
+BUS-BRA,Learned gate,0.02,8,367,29.0,22.0,312.0
+BUS-BRA,Random expectation,0.03,11,364,31.061333333333334,21.354666666666667,331.968
+BUS-BRA,Symmetric uncertainty,0.03,11,364,26.0,22.0,282.0
+BUS-BRA,Asymmetric priority,0.03,11,364,26.0,22.0,282.0
+BUS-BRA,Learned gate,0.03,11,364,26.0,22.0,282.0
+BUS-BRA,Random expectation,0.04,15,360,30.72,21.12,328.32
+BUS-BRA,Symmetric uncertainty,0.04,15,360,26.0,21.0,281.0
+BUS-BRA,Asymmetric priority,0.04,15,360,25.0,22.0,272.0
+BUS-BRA,Learned gate,0.04,15,360,25.0,22.0,272.0
+BUS-BRA,Random expectation,0.05,19,356,30.378666666666668,20.88533333333333,324.672
+BUS-BRA,Symmetric uncertainty,0.05,19,356,25.0,21.0,271.0
+BUS-BRA,Asymmetric priority,0.05,19,356,22.0,22.0,242.0
+BUS-BRA,Learned gate,0.05,19,356,24.0,22.0,262.0
+BUS-BRA,Random expectation,0.06,22,353,30.122666666666667,20.709333333333333,321.936
+BUS-BRA,Symmetric uncertainty,0.06,22,353,23.0,20.0,250.0
+BUS-BRA,Asymmetric priority,0.06,22,353,19.0,22.0,212.0
+BUS-BRA,Learned gate,0.06,22,353,23.0,22.0,252.0
+BUS-BRA,Random expectation,0.07,26,349,29.781333333333333,20.474666666666668,318.288
+BUS-BRA,Symmetric uncertainty,0.07,26,349,21.0,19.0,229.0
+BUS-BRA,Asymmetric priority,0.07,26,349,19.0,22.0,212.0
+BUS-BRA,Learned gate,0.07,26,349,22.0,20.0,240.0
+BUS-BRA,Random expectation,0.08,30,345,29.44,20.24,314.64
+BUS-BRA,Symmetric uncertainty,0.08,30,345,21.0,17.0,227.0
+BUS-BRA,Asymmetric priority,0.08,30,345,18.0,22.0,202.0
+BUS-BRA,Learned gate,0.08,30,345,22.0,20.0,240.0
+BUS-BRA,Random expectation,0.09,34,341,29.098666666666666,20.005333333333333,310.992
+BUS-BRA,Symmetric uncertainty,0.09,34,341,21.0,16.0,226.0
+BUS-BRA,Asymmetric priority,0.09,34,341,18.0,22.0,202.0
+BUS-BRA,Learned gate,0.09,34,341,20.0,20.0,220.0
+BUS-BRA,Random expectation,0.1,38,337,28.75733333333333,19.770666666666667,307.344
+BUS-BRA,Symmetric uncertainty,0.1,38,337,20.0,16.0,216.0
+BUS-BRA,Asymmetric priority,0.1,38,337,16.0,22.0,182.0
+BUS-BRA,Learned gate,0.1,38,337,18.0,20.0,200.0
+BUS-BRA,Random expectation,0.11,41,334,28.501333333333335,19.594666666666665,304.608
+BUS-BRA,Symmetric uncertainty,0.11,41,334,19.0,16.0,206.0
+BUS-BRA,Asymmetric priority,0.11,41,334,16.0,21.0,181.0
+BUS-BRA,Learned gate,0.11,41,334,18.0,20.0,200.0
+BUS-BRA,Random expectation,0.12,45,330,28.16,19.36,300.96
+BUS-BRA,Symmetric uncertainty,0.12,45,330,19.0,16.0,206.0
+BUS-BRA,Asymmetric priority,0.12,45,330,14.0,21.0,161.0
+BUS-BRA,Learned gate,0.12,45,330,16.0,20.0,180.0
+BUS-BRA,Random expectation,0.13,49,326,27.818666666666665,19.125333333333334,297.312
+BUS-BRA,Symmetric uncertainty,0.13,49,326,18.0,16.0,196.0
+BUS-BRA,Asymmetric priority,0.13,49,326,13.0,21.0,151.0
+BUS-BRA,Learned gate,0.13,49,326,14.0,20.0,160.0
+BUS-BRA,Random expectation,0.14,53,322,27.477333333333334,18.890666666666668,293.664
+BUS-BRA,Symmetric uncertainty,0.14,53,322,18.0,16.0,196.0
+BUS-BRA,Asymmetric priority,0.14,53,322,12.0,21.0,141.0
+BUS-BRA,Learned gate,0.14,53,322,14.0,19.0,159.0
+BUS-BRA,Random expectation,0.15,56,319,27.221333333333334,18.714666666666666,290.928
+BUS-BRA,Symmetric uncertainty,0.15,56,319,17.0,16.0,186.0
+BUS-BRA,Asymmetric priority,0.15,56,319,11.0,20.0,130.0
+BUS-BRA,Learned gate,0.15,56,319,14.0,19.0,159.0
+BUS-BRA,Random expectation,0.16,60,315,26.88,18.48,287.28
+BUS-BRA,Symmetric uncertainty,0.16,60,315,17.0,16.0,186.0
+BUS-BRA,Asymmetric priority,0.16,60,315,11.0,20.0,130.0
+BUS-BRA,Learned gate,0.16,60,315,12.0,19.0,139.0
+BUS-BRA,Random expectation,0.17,64,311,26.538666666666668,18.245333333333335,283.632
+BUS-BRA,Symmetric uncertainty,0.17,64,311,16.0,15.0,175.0
+BUS-BRA,Asymmetric priority,0.17,64,311,10.0,20.0,120.0
+BUS-BRA,Learned gate,0.17,64,311,10.0,19.0,119.0
+BUS-BRA,Random expectation,0.18,68,307,26.197333333333333,18.010666666666665,279.984
+BUS-BRA,Symmetric uncertainty,0.18,68,307,14.0,15.0,155.0
+BUS-BRA,Asymmetric priority,0.18,68,307,9.0,18.0,108.0
+BUS-BRA,Learned gate,0.18,68,307,9.0,18.0,108.0
+BUS-BRA,Random expectation,0.19,71,304,25.941333333333333,17.834666666666667,277.248
+BUS-BRA,Symmetric uncertainty,0.19,71,304,13.0,15.0,145.0
+BUS-BRA,Asymmetric priority,0.19,71,304,9.0,17.0,107.0
+BUS-BRA,Learned gate,0.19,71,304,8.0,18.0,98.0
+BUS-BRA,Random expectation,0.2,75,300,25.6,17.6,273.6
+BUS-BRA,Symmetric uncertainty,0.2,75,300,12.0,14.0,134.0
+BUS-BRA,Asymmetric priority,0.2,75,300,9.0,17.0,107.0
+BUS-BRA,Learned gate,0.2,75,300,8.0,18.0,98.0
+BUS-BRA,Random expectation,0.21,79,296,25.258666666666667,17.365333333333332,269.952
+BUS-BRA,Symmetric uncertainty,0.21,79,296,11.0,14.0,124.0
+BUS-BRA,Asymmetric priority,0.21,79,296,8.0,17.0,97.0
+BUS-BRA,Learned gate,0.21,79,296,8.0,17.0,97.0
+BUS-BRA,Random expectation,0.22,82,293,25.002666666666666,17.189333333333334,267.216
+BUS-BRA,Symmetric uncertainty,0.22,82,293,11.0,14.0,124.0
+BUS-BRA,Asymmetric priority,0.22,82,293,7.0,16.0,86.0
+BUS-BRA,Learned gate,0.22,82,293,7.0,17.0,87.0
+BUS-BRA,Random expectation,0.23,86,289,24.661333333333335,16.954666666666668,263.568
+BUS-BRA,Symmetric uncertainty,0.23,86,289,11.0,14.0,124.0
+BUS-BRA,Asymmetric priority,0.23,86,289,7.0,16.0,86.0
+BUS-BRA,Learned gate,0.23,86,289,6.0,17.0,77.0
+BUS-BRA,Random expectation,0.24,90,285,24.32,16.72,259.92
+BUS-BRA,Symmetric uncertainty,0.24,90,285,9.0,14.0,104.0
+BUS-BRA,Asymmetric priority,0.24,90,285,7.0,16.0,86.0
+BUS-BRA,Learned gate,0.24,90,285,6.0,17.0,77.0
+BUS-BRA,Random expectation,0.25,94,281,23.978666666666665,16.485333333333333,256.272
+BUS-BRA,Symmetric uncertainty,0.25,94,281,9.0,11.0,101.0
+BUS-BRA,Asymmetric priority,0.25,94,281,7.0,16.0,86.0
+BUS-BRA,Learned gate,0.25,94,281,6.0,16.0,76.0
+BUS-BRA,Random expectation,0.26,98,277,23.637333333333334,16.250666666666667,252.624
+BUS-BRA,Symmetric uncertainty,0.26,98,277,9.0,11.0,101.0
+BUS-BRA,Asymmetric priority,0.26,98,277,6.0,16.0,76.0
+BUS-BRA,Learned gate,0.26,98,277,6.0,16.0,76.0
+BUS-BRA,Random expectation,0.27,101,274,23.381333333333334,16.074666666666666,249.888
+BUS-BRA,Symmetric uncertainty,0.27,101,274,9.0,11.0,101.0
+BUS-BRA,Asymmetric priority,0.27,101,274,6.0,16.0,76.0
+BUS-BRA,Learned gate,0.27,101,274,6.0,16.0,76.0
+BUS-BRA,Random expectation,0.28,105,270,23.04,15.84,246.24
+BUS-BRA,Symmetric uncertainty,0.28,105,270,8.0,11.0,91.0
+BUS-BRA,Asymmetric priority,0.28,105,270,6.0,16.0,76.0
+BUS-BRA,Learned gate,0.28,105,270,6.0,16.0,76.0
+BUS-BRA,Random expectation,0.29,109,266,22.698666666666668,15.605333333333334,242.592
+BUS-BRA,Symmetric uncertainty,0.29,109,266,7.0,11.0,81.0
+BUS-BRA,Asymmetric priority,0.29,109,266,6.0,16.0,76.0
+BUS-BRA,Learned gate,0.29,109,266,5.0,16.0,66.0
+BUS-BRA,Random expectation,0.3,112,263,22.442666666666668,15.429333333333334,239.856
+BUS-BRA,Symmetric uncertainty,0.3,112,263,7.0,11.0,81.0
+BUS-BRA,Asymmetric priority,0.3,112,263,6.0,16.0,76.0
+BUS-BRA,Learned gate,0.3,112,263,5.0,16.0,66.0
+BUS-BRA,Random expectation,0.31,116,259,22.101333333333333,15.194666666666667,236.208
+BUS-BRA,Symmetric uncertainty,0.31,116,259,7.0,10.0,80.0
+BUS-BRA,Asymmetric priority,0.31,116,259,5.0,16.0,66.0
+BUS-BRA,Learned gate,0.31,116,259,5.0,16.0,66.0
+BUS-BRA,Random expectation,0.32,120,255,21.76,14.96,232.56
+BUS-BRA,Symmetric uncertainty,0.32,120,255,7.0,9.0,79.0
+BUS-BRA,Asymmetric priority,0.32,120,255,5.0,16.0,66.0
+BUS-BRA,Learned gate,0.32,120,255,5.0,16.0,66.0
+BUS-BRA,Random expectation,0.33,124,251,21.418666666666667,14.725333333333333,228.912
+BUS-BRA,Symmetric uncertainty,0.33,124,251,6.0,9.0,69.0
+BUS-BRA,Asymmetric priority,0.33,124,251,5.0,16.0,66.0
+BUS-BRA,Learned gate,0.33,124,251,5.0,16.0,66.0
+BUS-BRA,Random expectation,0.34,128,247,21.077333333333332,14.490666666666666,225.264
+BUS-BRA,Symmetric uncertainty,0.34,128,247,6.0,7.0,67.0
+BUS-BRA,Asymmetric priority,0.34,128,247,5.0,16.0,66.0
+BUS-BRA,Learned gate,0.34,128,247,5.0,16.0,66.0
+BUS-BRA,Random expectation,0.35,131,244,20.82133333333333,14.314666666666668,222.528
+BUS-BRA,Symmetric uncertainty,0.35,131,244,6.0,7.0,67.0
+BUS-BRA,Asymmetric priority,0.35,131,244,5.0,16.0,66.0
+BUS-BRA,Learned gate,0.35,131,244,5.0,16.0,66.0
+BUS-BRA,Random expectation,0.36,135,240,20.48,14.08,218.88
+BUS-BRA,Symmetric uncertainty,0.36,135,240,6.0,7.0,67.0
+BUS-BRA,Asymmetric priority,0.36,135,240,5.0,16.0,66.0
+BUS-BRA,Learned gate,0.36,135,240,5.0,16.0,66.0
+BUS-BRA,Random expectation,0.37,139,236,20.138666666666666,13.845333333333333,215.232
+BUS-BRA,Symmetric uncertainty,0.37,139,236,6.0,6.0,66.0
+BUS-BRA,Asymmetric priority,0.37,139,236,5.0,16.0,66.0
+BUS-BRA,Learned gate,0.37,139,236,5.0,16.0,66.0
+BUS-BRA,Random expectation,0.38,142,233,19.882666666666665,13.669333333333332,212.496
+BUS-BRA,Symmetric uncertainty,0.38,142,233,6.0,4.0,64.0
+BUS-BRA,Asymmetric priority,0.38,142,233,5.0,15.0,65.0
+BUS-BRA,Learned gate,0.38,142,233,4.0,16.0,56.0
+BUS-BRA,Random expectation,0.39,146,229,19.541333333333334,13.434666666666667,208.848
+BUS-BRA,Symmetric uncertainty,0.39,146,229,6.0,4.0,64.0
+BUS-BRA,Asymmetric priority,0.39,146,229,4.0,15.0,55.0
+BUS-BRA,Learned gate,0.39,146,229,3.0,16.0,46.0
+BUS-BRA,Random expectation,0.4,150,225,19.2,13.2,205.2
+BUS-BRA,Symmetric uncertainty,0.4,150,225,6.0,4.0,64.0
+BUS-BRA,Asymmetric priority,0.4,150,225,4.0,15.0,55.0
+BUS-BRA,Learned gate,0.4,150,225,3.0,16.0,46.0
+BUS-BRA,Random expectation,0.41,154,221,18.858666666666668,12.965333333333334,201.552
+BUS-BRA,Symmetric uncertainty,0.41,154,221,5.0,4.0,54.0
+BUS-BRA,Asymmetric priority,0.41,154,221,2.0,15.0,35.0
+BUS-BRA,Learned gate,0.41,154,221,3.0,15.0,45.0
+BUS-BRA,Random expectation,0.42,158,217,18.517333333333333,12.730666666666666,197.904
+BUS-BRA,Symmetric uncertainty,0.42,158,217,5.0,4.0,54.0
+BUS-BRA,Asymmetric priority,0.42,158,217,2.0,15.0,35.0
+BUS-BRA,Learned gate,0.42,158,217,2.0,15.0,35.0
+BUS-BRA,Random expectation,0.43,161,214,18.261333333333333,12.554666666666666,195.168
+BUS-BRA,Symmetric uncertainty,0.43,161,214,5.0,4.0,54.0
+BUS-BRA,Asymmetric priority,0.43,161,214,2.0,14.0,34.0
+BUS-BRA,Learned gate,0.43,161,214,2.0,14.0,34.0
+BUS-BRA,Random expectation,0.44,165,210,17.92,12.32,191.52
+BUS-BRA,Symmetric uncertainty,0.44,165,210,5.0,4.0,54.0
+BUS-BRA,Asymmetric priority,0.44,165,210,2.0,14.0,34.0
+BUS-BRA,Learned gate,0.44,165,210,2.0,14.0,34.0
+BUS-BRA,Random expectation,0.45,169,206,17.578666666666667,12.085333333333333,187.872
+BUS-BRA,Symmetric uncertainty,0.45,169,206,5.0,4.0,54.0
+BUS-BRA,Asymmetric priority,0.45,169,206,2.0,14.0,34.0
+BUS-BRA,Learned gate,0.45,169,206,2.0,14.0,34.0
+BUS-BRA,Random expectation,0.46,172,203,17.322666666666667,11.909333333333333,185.136
+BUS-BRA,Symmetric uncertainty,0.46,172,203,5.0,4.0,54.0
+BUS-BRA,Asymmetric priority,0.46,172,203,2.0,14.0,34.0
+BUS-BRA,Learned gate,0.46,172,203,2.0,14.0,34.0
+BUS-BRA,Random expectation,0.47,176,199,16.981333333333332,11.674666666666667,181.488
+BUS-BRA,Symmetric uncertainty,0.47,176,199,5.0,3.0,53.0
+BUS-BRA,Asymmetric priority,0.47,176,199,2.0,14.0,34.0
+BUS-BRA,Learned gate,0.47,176,199,2.0,14.0,34.0
+BUS-BRA,Random expectation,0.48,180,195,16.64,11.44,177.84
+BUS-BRA,Symmetric uncertainty,0.48,180,195,5.0,3.0,53.0
+BUS-BRA,Asymmetric priority,0.48,180,195,2.0,14.0,34.0
+BUS-BRA,Learned gate,0.48,180,195,2.0,14.0,34.0
+BUS-BRA,Random expectation,0.49,184,191,16.298666666666666,11.205333333333334,174.192
+BUS-BRA,Symmetric uncertainty,0.49,184,191,4.0,3.0,43.0
+BUS-BRA,Asymmetric priority,0.49,184,191,2.0,14.0,34.0
+BUS-BRA,Learned gate,0.49,184,191,2.0,14.0,34.0
+BUS-BRA,Random expectation,0.5,188,187,15.957333333333333,10.970666666666666,170.544
+BUS-BRA,Symmetric uncertainty,0.5,188,187,4.0,3.0,43.0
+BUS-BRA,Asymmetric priority,0.5,188,187,2.0,14.0,34.0
+BUS-BRA,Learned gate,0.5,188,187,2.0,14.0,34.0
+UCI Mass,Random expectation,0.0,0,193,9.0,28.0,118.0
+UCI Mass,Symmetric uncertainty,0.0,0,193,9.0,28.0,118.0
+UCI Mass,Asymmetric priority,0.0,0,193,9.0,28.0,118.0
+UCI Mass,Learned gate,0.0,0,193,9.0,28.0,118.0
+UCI Mass,Random expectation,0.01,2,191,8.906735751295336,27.70984455958549,116.77720207253886
+UCI Mass,Symmetric uncertainty,0.01,2,191,9.0,28.0,118.0
+UCI Mass,Asymmetric priority,0.01,2,191,8.0,28.0,108.0
+UCI Mass,Learned gate,0.01,2,191,8.0,28.0,108.0
+UCI Mass,Random expectation,0.02,4,189,8.813471502590673,27.419689119170986,115.55440414507773
+UCI Mass,Symmetric uncertainty,0.02,4,189,8.0,28.0,108.0
+UCI Mass,Asymmetric priority,0.02,4,189,8.0,28.0,108.0
+UCI Mass,Learned gate,0.02,4,189,8.0,27.0,107.0
+UCI Mass,Random expectation,0.03,6,187,8.720207253886011,27.129533678756477,114.33160621761658
+UCI Mass,Symmetric uncertainty,0.03,6,187,8.0,26.0,106.0
+UCI Mass,Asymmetric priority,0.03,6,187,8.0,28.0,108.0
+UCI Mass,Learned gate,0.03,6,187,8.0,25.0,105.0
+UCI Mass,Random expectation,0.04,8,185,8.626943005181348,26.83937823834197,113.10880829015544
+UCI Mass,Symmetric uncertainty,0.04,8,185,8.0,24.0,104.0
+UCI Mass,Asymmetric priority,0.04,8,185,8.0,28.0,108.0
+UCI Mass,Learned gate,0.04,8,185,8.0,24.0,104.0
+UCI Mass,Random expectation,0.05,10,183,8.533678756476684,26.54922279792746,111.88601036269431
+UCI Mass,Symmetric uncertainty,0.05,10,183,8.0,24.0,104.0
+UCI Mass,Asymmetric priority,0.05,10,183,7.0,28.0,98.0
+UCI Mass,Learned gate,0.05,10,183,7.0,24.0,94.0
+UCI Mass,Random expectation,0.06,12,181,8.44041450777202,26.259067357512954,110.66321243523316
+UCI Mass,Symmetric uncertainty,0.06,12,181,7.0,24.0,94.0
+UCI Mass,Asymmetric priority,0.06,12,181,7.0,28.0,98.0
+UCI Mass,Learned gate,0.06,12,181,7.0,24.0,94.0
+UCI Mass,Random expectation,0.07,14,179,8.347150259067357,25.968911917098445,109.44041450777202
+UCI Mass,Symmetric uncertainty,0.07,14,179,7.0,24.0,94.0
+UCI Mass,Asymmetric priority,0.07,14,179,7.0,28.0,98.0
+UCI Mass,Learned gate,0.07,14,179,7.0,24.0,94.0
+UCI Mass,Random expectation,0.08,15,178,8.300518134715025,25.82383419689119,108.82901554404145
+UCI Mass,Symmetric uncertainty,0.08,15,178,7.0,24.0,94.0
+UCI Mass,Asymmetric priority,0.08,15,178,7.0,28.0,98.0
+UCI Mass,Learned gate,0.08,15,178,7.0,24.0,94.0
+UCI Mass,Random expectation,0.09,17,176,8.207253886010363,25.533678756476682,107.60621761658031
+UCI Mass,Symmetric uncertainty,0.09,17,176,7.0,23.0,93.0
+UCI Mass,Asymmetric priority,0.09,17,176,7.0,28.0,98.0
+UCI Mass,Learned gate,0.09,17,176,7.0,24.0,94.0
+UCI Mass,Random expectation,0.1,19,174,8.1139896373057,25.243523316062177,106.38341968911917
+UCI Mass,Symmetric uncertainty,0.1,19,174,7.0,22.0,92.0
+UCI Mass,Asymmetric priority,0.1,19,174,7.0,28.0,98.0
+UCI Mass,Learned gate,0.1,19,174,7.0,24.0,94.0
+UCI Mass,Random expectation,0.11,21,172,8.020725388601036,24.95336787564767,105.16062176165804
+UCI Mass,Symmetric uncertainty,0.11,21,172,7.0,22.0,92.0
+UCI Mass,Asymmetric priority,0.11,21,172,7.0,26.0,96.0
+UCI Mass,Learned gate,0.11,21,172,7.0,24.0,94.0
+UCI Mass,Random expectation,0.12,23,170,7.927461139896373,24.66321243523316,103.93782383419689
+UCI Mass,Symmetric uncertainty,0.12,23,170,7.0,22.0,92.0
+UCI Mass,Asymmetric priority,0.12,23,170,7.0,24.0,94.0
+UCI Mass,Learned gate,0.12,23,170,7.0,24.0,94.0
+UCI Mass,Random expectation,0.13,25,168,7.83419689119171,24.373056994818654,102.71502590673575
+UCI Mass,Symmetric uncertainty,0.13,25,168,7.0,21.0,91.0
+UCI Mass,Asymmetric priority,0.13,25,168,7.0,24.0,94.0
+UCI Mass,Learned gate,0.13,25,168,7.0,24.0,94.0
+UCI Mass,Random expectation,0.14,27,166,7.740932642487047,24.082901554404145,101.49222797927462
+UCI Mass,Symmetric uncertainty,0.14,27,166,7.0,21.0,91.0
+UCI Mass,Asymmetric priority,0.14,27,166,7.0,24.0,94.0
+UCI Mass,Learned gate,0.14,27,166,6.0,24.0,84.0
+UCI Mass,Random expectation,0.15,29,164,7.647668393782383,23.792746113989637,100.26943005181347
+UCI Mass,Symmetric uncertainty,0.15,29,164,7.0,19.0,89.0
+UCI Mass,Asymmetric priority,0.15,29,164,6.0,24.0,84.0
+UCI Mass,Learned gate,0.15,29,164,6.0,24.0,84.0
+UCI Mass,Random expectation,0.16,31,162,7.55440414507772,23.502590673575128,99.04663212435233
+UCI Mass,Symmetric uncertainty,0.16,31,162,7.0,19.0,89.0
+UCI Mass,Asymmetric priority,0.16,31,162,6.0,24.0,84.0
+UCI Mass,Learned gate,0.16,31,162,6.0,24.0,84.0
+UCI Mass,Random expectation,0.17,33,160,7.461139896373057,23.212435233160623,97.8238341968912
+UCI Mass,Symmetric uncertainty,0.17,33,160,7.0,18.0,88.0
+UCI Mass,Asymmetric priority,0.17,33,160,6.0,24.0,84.0
+UCI Mass,Learned gate,0.17,33,160,6.0,23.0,83.0
+UCI Mass,Random expectation,0.18,35,158,7.367875647668394,22.922279792746114,96.60103626943005
+UCI Mass,Symmetric uncertainty,0.18,35,158,7.0,16.0,86.0
+UCI Mass,Asymmetric priority,0.18,35,158,6.0,23.0,83.0
+UCI Mass,Learned gate,0.18,35,158,6.0,23.0,83.0
+UCI Mass,Random expectation,0.19,37,156,7.274611398963731,22.632124352331605,95.37823834196891
+UCI Mass,Symmetric uncertainty,0.19,37,156,7.0,16.0,86.0
+UCI Mass,Asymmetric priority,0.19,37,156,6.0,22.0,82.0
+UCI Mass,Learned gate,0.19,37,156,6.0,22.0,82.0
+UCI Mass,Random expectation,0.2,39,154,7.181347150259067,22.3419689119171,94.15544041450777
+UCI Mass,Symmetric uncertainty,0.2,39,154,7.0,15.0,85.0
+UCI Mass,Asymmetric priority,0.2,39,154,5.0,22.0,72.0
+UCI Mass,Learned gate,0.2,39,154,5.0,22.0,72.0
+UCI Mass,Random expectation,0.21,41,152,7.0880829015544045,22.05181347150259,92.93264248704664
+UCI Mass,Symmetric uncertainty,0.21,41,152,7.0,15.0,85.0
+UCI Mass,Asymmetric priority,0.21,41,152,5.0,21.0,71.0
+UCI Mass,Learned gate,0.21,41,152,5.0,22.0,72.0
+UCI Mass,Random expectation,0.22,42,151,7.041450777202073,21.906735751295336,92.32124352331606
+UCI Mass,Symmetric uncertainty,0.22,42,151,7.0,15.0,85.0
+UCI Mass,Asymmetric priority,0.22,42,151,5.0,21.0,71.0
+UCI Mass,Learned gate,0.22,42,151,5.0,22.0,72.0
+UCI Mass,Random expectation,0.23,44,149,6.948186528497409,21.616580310880828,91.09844559585493
+UCI Mass,Symmetric uncertainty,0.23,44,149,7.0,15.0,85.0
+UCI Mass,Asymmetric priority,0.23,44,149,5.0,21.0,71.0
+UCI Mass,Learned gate,0.23,44,149,4.0,22.0,62.0
+UCI Mass,Random expectation,0.24,46,147,6.8549222797927465,21.326424870466322,89.87564766839378
+UCI Mass,Symmetric uncertainty,0.24,46,147,7.0,14.0,84.0
+UCI Mass,Asymmetric priority,0.24,46,147,5.0,21.0,71.0
+UCI Mass,Learned gate,0.24,46,147,4.0,22.0,62.0
+UCI Mass,Random expectation,0.25,48,145,6.761658031088083,21.036269430051814,88.65284974093264
+UCI Mass,Symmetric uncertainty,0.25,48,145,7.0,14.0,84.0
+UCI Mass,Asymmetric priority,0.25,48,145,5.0,19.0,69.0
+UCI Mass,Learned gate,0.25,48,145,3.0,22.0,52.0
+UCI Mass,Random expectation,0.26,50,143,6.668393782383419,20.746113989637305,87.43005181347151
+UCI Mass,Symmetric uncertainty,0.26,50,143,7.0,13.0,83.0
+UCI Mass,Asymmetric priority,0.26,50,143,4.0,19.0,59.0
+UCI Mass,Learned gate,0.26,50,143,3.0,22.0,52.0
+UCI Mass,Random expectation,0.27,52,141,6.575129533678757,20.4559585492228,86.20725388601036
+UCI Mass,Symmetric uncertainty,0.27,52,141,7.0,12.0,82.0
+UCI Mass,Asymmetric priority,0.27,52,141,4.0,19.0,59.0
+UCI Mass,Learned gate,0.27,52,141,3.0,22.0,52.0
+UCI Mass,Random expectation,0.28,54,139,6.481865284974093,20.16580310880829,84.98445595854922
+UCI Mass,Symmetric uncertainty,0.28,54,139,7.0,11.0,81.0
+UCI Mass,Asymmetric priority,0.28,54,139,3.0,18.0,48.0
+UCI Mass,Learned gate,0.28,54,139,3.0,22.0,52.0
+UCI Mass,Random expectation,0.29,56,137,6.38860103626943,19.875647668393782,83.76165803108809
+UCI Mass,Symmetric uncertainty,0.29,56,137,7.0,11.0,81.0
+UCI Mass,Asymmetric priority,0.29,56,137,3.0,17.0,47.0
+UCI Mass,Learned gate,0.29,56,137,2.0,22.0,42.0
+UCI Mass,Random expectation,0.3,58,135,6.295336787564767,19.585492227979273,82.53886010362694
+UCI Mass,Symmetric uncertainty,0.3,58,135,7.0,11.0,81.0
+UCI Mass,Asymmetric priority,0.3,58,135,2.0,17.0,37.0
+UCI Mass,Learned gate,0.3,58,135,2.0,22.0,42.0
+UCI Mass,Random expectation,0.31,60,133,6.2020725388601035,19.295336787564768,81.3160621761658
+UCI Mass,Symmetric uncertainty,0.31,60,133,7.0,11.0,81.0
+UCI Mass,Asymmetric priority,0.31,60,133,2.0,17.0,37.0
+UCI Mass,Learned gate,0.31,60,133,2.0,21.0,41.0
+UCI Mass,Random expectation,0.32,62,131,6.108808290155441,19.00518134715026,80.09326424870466
+UCI Mass,Symmetric uncertainty,0.32,62,131,7.0,10.0,80.0
+UCI Mass,Asymmetric priority,0.32,62,131,2.0,16.0,36.0
+UCI Mass,Learned gate,0.32,62,131,2.0,21.0,41.0
+UCI Mass,Random expectation,0.33,64,129,6.015544041450777,18.71502590673575,78.87046632124353
+UCI Mass,Symmetric uncertainty,0.33,64,129,7.0,9.0,79.0
+UCI Mass,Asymmetric priority,0.33,64,129,2.0,15.0,35.0
+UCI Mass,Learned gate,0.33,64,129,2.0,21.0,41.0
+UCI Mass,Random expectation,0.34,66,127,5.922279792746114,18.424870466321245,77.64766839378238
+UCI Mass,Symmetric uncertainty,0.34,66,127,7.0,9.0,79.0
+UCI Mass,Asymmetric priority,0.34,66,127,2.0,15.0,35.0
+UCI Mass,Learned gate,0.34,66,127,2.0,21.0,41.0
+UCI Mass,Random expectation,0.35,68,125,5.829015544041451,18.134715025906736,76.42487046632124
+UCI Mass,Symmetric uncertainty,0.35,68,125,7.0,9.0,79.0
+UCI Mass,Asymmetric priority,0.35,68,125,2.0,15.0,35.0
+UCI Mass,Learned gate,0.35,68,125,2.0,21.0,41.0
+UCI Mass,Random expectation,0.36,69,124,5.782383419689119,17.989637305699482,75.81347150259067
+UCI Mass,Symmetric uncertainty,0.36,69,124,7.0,9.0,79.0
+UCI Mass,Asymmetric priority,0.36,69,124,2.0,15.0,35.0
+UCI Mass,Learned gate,0.36,69,124,2.0,20.0,40.0
+UCI Mass,Random expectation,0.37,71,122,5.689119170984456,17.699481865284973,74.59067357512953
+UCI Mass,Symmetric uncertainty,0.37,71,122,6.0,9.0,69.0
+UCI Mass,Asymmetric priority,0.37,71,122,2.0,15.0,35.0
+UCI Mass,Learned gate,0.37,71,122,2.0,19.0,39.0
+UCI Mass,Random expectation,0.38,73,120,5.595854922279793,17.409326424870468,73.3678756476684
+UCI Mass,Symmetric uncertainty,0.38,73,120,6.0,7.0,67.0
+UCI Mass,Asymmetric priority,0.38,73,120,2.0,15.0,35.0
+UCI Mass,Learned gate,0.38,73,120,2.0,17.0,37.0
+UCI Mass,Random expectation,0.39,75,118,5.5025906735751295,17.11917098445596,72.14507772020725
+UCI Mass,Symmetric uncertainty,0.39,75,118,6.0,7.0,67.0
+UCI Mass,Asymmetric priority,0.39,75,118,2.0,14.0,34.0
+UCI Mass,Learned gate,0.39,75,118,2.0,16.0,36.0
+UCI Mass,Random expectation,0.4,77,116,5.409326424870466,16.82901554404145,70.92227979274611
+UCI Mass,Symmetric uncertainty,0.4,77,116,6.0,7.0,67.0
+UCI Mass,Asymmetric priority,0.4,77,116,2.0,14.0,34.0
+UCI Mass,Learned gate,0.4,77,116,2.0,16.0,36.0
+UCI Mass,Random expectation,0.41,79,114,5.316062176165803,16.53886010362694,69.69948186528498
+UCI Mass,Symmetric uncertainty,0.41,79,114,6.0,7.0,67.0
+UCI Mass,Asymmetric priority,0.41,79,114,2.0,13.0,33.0
+UCI Mass,Learned gate,0.41,79,114,1.0,16.0,26.0
+UCI Mass,Random expectation,0.42,81,112,5.22279792746114,16.248704663212436,68.47668393782384
+UCI Mass,Symmetric uncertainty,0.42,81,112,6.0,6.0,66.0
+UCI Mass,Asymmetric priority,0.42,81,112,2.0,12.0,32.0
+UCI Mass,Learned gate,0.42,81,112,1.0,15.0,25.0
+UCI Mass,Random expectation,0.43,83,110,5.129533678756476,15.958549222797927,67.25388601036269
+UCI Mass,Symmetric uncertainty,0.43,83,110,6.0,6.0,66.0
+UCI Mass,Asymmetric priority,0.43,83,110,2.0,11.0,31.0
+UCI Mass,Learned gate,0.43,83,110,1.0,14.0,24.0
+UCI Mass,Random expectation,0.44,85,108,5.036269430051814,15.66839378238342,66.03108808290155
+UCI Mass,Symmetric uncertainty,0.44,85,108,5.0,6.0,56.0
+UCI Mass,Asymmetric priority,0.44,85,108,2.0,11.0,31.0
+UCI Mass,Learned gate,0.44,85,108,1.0,14.0,24.0
+UCI Mass,Random expectation,0.45,87,106,4.94300518134715,15.378238341968911,64.80829015544042
+UCI Mass,Symmetric uncertainty,0.45,87,106,5.0,6.0,56.0
+UCI Mass,Asymmetric priority,0.45,87,106,2.0,11.0,31.0
+UCI Mass,Learned gate,0.45,87,106,1.0,14.0,24.0
+UCI Mass,Random expectation,0.46,89,104,4.849740932642487,15.088082901554404,63.58549222797927
+UCI Mass,Symmetric uncertainty,0.46,89,104,5.0,5.0,55.0
+UCI Mass,Asymmetric priority,0.46,89,104,1.0,11.0,21.0
+UCI Mass,Learned gate,0.46,89,104,1.0,13.0,23.0
+UCI Mass,Random expectation,0.47,91,102,4.756476683937824,14.797927461139896,62.362694300518136
+UCI Mass,Symmetric uncertainty,0.47,91,102,5.0,5.0,55.0
+UCI Mass,Asymmetric priority,0.47,91,102,1.0,11.0,21.0
+UCI Mass,Learned gate,0.47,91,102,1.0,12.0,22.0
+UCI Mass,Random expectation,0.48,93,100,4.66321243523316,14.507772020725389,61.13989637305699
+UCI Mass,Symmetric uncertainty,0.48,93,100,5.0,4.0,54.0
+UCI Mass,Asymmetric priority,0.48,93,100,1.0,11.0,21.0
+UCI Mass,Learned gate,0.48,93,100,1.0,12.0,22.0
+UCI Mass,Random expectation,0.49,95,98,4.569948186528498,14.217616580310882,59.917098445595855
+UCI Mass,Symmetric uncertainty,0.49,95,98,5.0,3.0,53.0
+UCI Mass,Asymmetric priority,0.49,95,98,1.0,11.0,21.0
+UCI Mass,Learned gate,0.49,95,98,1.0,12.0,22.0
+UCI Mass,Random expectation,0.5,96,97,4.523316062176166,14.072538860103627,59.30569948186528
+UCI Mass,Symmetric uncertainty,0.5,96,97,5.0,2.0,52.0
+UCI Mass,Asymmetric priority,0.5,96,97,1.0,11.0,21.0
+UCI Mass,Learned gate,0.5,96,97,1.0,12.0,22.0

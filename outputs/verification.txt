@@ -1,0 +1,5 @@
+PASS input file hashes and executed training script hash
+PASS BrEaST: holdout metrics, confusion matrix, all 204 policy/budget rows, 20% referral flags and saved split
+PASS BUS-BRA: holdout metrics, confusion matrix, all 204 policy/budget rows, 20% referral flags and saved split
+PASS UCI Mass: holdout metrics, confusion matrix, all 204 policy/budget rows, 20% referral flags and saved split
+PASS no report values were used in these checks; all metrics agree with saved predictions

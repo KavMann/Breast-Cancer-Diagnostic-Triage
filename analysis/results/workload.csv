@@ -1,0 +1,5 @@
+budget,policy,images_reviewed,patients_reviewed,retained_FN,retained_FP,weighted_error
+image,Asymmetric priority,75,58,9,17,107
+image,Learned gate,75,61,8,18,98
+patient,Asymmetric priority,76,43,8,15,95
+patient,Learned gate,78,43,12,14,134

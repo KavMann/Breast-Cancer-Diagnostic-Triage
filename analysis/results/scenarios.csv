@@ -1,0 +1,10 @@
+cohort,capacity,delta5,delta10,delta20
+BUS-BRA,0.1,8,18,38
+BUS-BRA,0.2,-4,-9,-19
+BUS-BRA,0.3,-5,-10,-20
+BrEaST,0.1,0,0,0
+BrEaST,0.2,4,9,19
+BrEaST,0.3,5,10,20
+UCI Mass,0.1,-4,-4,-4
+UCI Mass,0.2,0,0,0
+UCI Mass,0.3,5,5,5

@@ -1,0 +1,6 @@
+group,patients,images,fn_images,patients_with_fn,fp_images
+both,35,64,17,13,7
+asymmetric_only,8,12,7,4,0
+learned_only,8,14,3,2,1
+outside_asymmetric,170,299,8,5,15
+outside_learned,170,297,12,7,14

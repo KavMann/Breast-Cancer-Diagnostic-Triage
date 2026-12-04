@@ -1,0 +1,18 @@
+{
+  "development_n": 768,
+  "holdout_rows_evaluated": 0,
+  "pooled_oof_ap": {
+    "numeric": 0.8099014140819728,
+    "one_hot": 0.8057798257960918,
+    "one_hot_minus_numeric": -0.00412158828588105
+  },
+  "versions": {
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "sha256": {
+    "splits_manifest.json": "486e719c3dc634a0ffb7815dbb351b7189bdc6fc5ee6b98593f52f14c369bd12",
+    "uci_mmd_processed.csv": "f7a603aa3e5bb1937792e9a17411dd5b497002c37f05ceec3c3c414634e195f0"
+  }
+}
